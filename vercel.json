@@ -1,8 +1,11 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/V2/index.html" },
-    { "source": "/i18n.js", "destination": "/V2/i18n.js" },
-    { "source": "/styles.css", "destination": "/V2/styles.css" },
-    { "source": "/script.js", "destination": "/V2/script.js" }
+    { "source": "/", "destination": "/V4/index.html" },
+    { "source": "/i18n.js", "destination": "/V4/i18n.js" },
+    { "source": "/styles.css", "destination": "/V4/styles.css" },
+    { "source": "/script.js", "destination": "/V4/script.js" },
+    { "source": "/resume.pdf", "destination": "/V4/resume.pdf" },
+    { "source": "/assets/:path*", "destination": "/V4/assets/:path*" },
+    { "source": "/media/:path*", "destination": "/V4/media/:path*" }
   ]
 }
